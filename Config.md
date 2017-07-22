@@ -1,7 +1,8 @@
 # The config file "config.ini"
 ## Location:
 The config.ini file resides next to the executable.
-If its empty the default values from withing the application code will be used.
+
+If its empty the default values from within the application code will be used.
 
 ## Sample configuration file
 
