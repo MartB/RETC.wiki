@@ -1,5 +1,5 @@
 > If you dont know where to put these refer to <https://github.com/MartB/RETC/wiki/Config>
-# Log
+# Log `[log]`
 ## format (string)
 > Specifies which log format pattern should be used.
 
@@ -36,7 +36,7 @@ typedef enum
 **Possible options:** 
 
 See above.
-# SDKManager
+# SDKManager `[sdk]`
 ## Emulated razer device ids (strings)
 > Sets the device id thats used for accepting device specific effects.
 > 
@@ -56,21 +56,31 @@ Check the `razerStringToDevID` map in the following file.
 
 > **Warning:** No error checking of the device type is made!
 
-# SDKs in general
+# RemoteProcedureCall Server `[rpc]`
+## processingdelay (long) in milliseconds
+> **Since: 3.2.2**    
+> Adds a processing delay to the receive thread on every playEffect call.
+
+**Default value:** `0`
+
+> This helps with lowering cpu usage due to software pushing out color updates as fast as the receiver accepts them.
+If you want to keep your cpu usage low i encourage you to set it to 1 millisecond. But keep in mind that doing that will add a tiny delay. If after that change you experience issues with the application, like lower framerates or dropped frames remove the delay as the sending application might use it in a timing critical part of its main logic.
+
+# Every sdk
 ## enabled (bool)
 > Sets the state of an sdk.
 
 **Default value:**  `true`
 
 **Possible options:** `true|false`
-# CorsairSDK
+# CorsairSDK `[sdk.CorsairCueSDK]`
 ## exclusivemode (bool)
 > Specifies whether or not the sdk uses exclusive mode (no other application can access the leds while exclusive mode is enabled).
 
 **Default value:**  `false`
 
 **Possible options:** `true|false`
-# RazerSDK
+# RazerSDK `[sdk.RazerPassthrough]`
 ## overwritedevices (bool)
 > Specifies whether or not the sdk should overwrite the emulated device ids with values obtained from the razer devices connected to the pc.
 
