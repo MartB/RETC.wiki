@@ -3,7 +3,7 @@
 In order to obtain the latest release visit https://github.com/MartB/RETC/releases/latest and download  
 [[/assets/install/file-ghub.png]]
 
-When the installer finished downloading this step is complete, you should now have it in your specified download folder
+When the installer finished downloading this step is complete, you should now have it in your specified download folder  
 [[/assets/install/file-local.png]]
 
 ## Installing
