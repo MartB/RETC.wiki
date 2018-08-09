@@ -73,6 +73,17 @@ If you want to keep your cpu usage low i encourage you to set it to 1 millisecon
 **Default value:**  `true`
 
 **Possible options:** `true|false`
+## enable_colortransformations (bool)
+> Specifies whether or not all color transformations are enabled.
+
+**Default value:**  `true`
+**Possible options:** `true|false`
+## gamma_adjustment (Vec3D)
+> Specifies the gamma values used within retc, can be used to brighten / darken colors artificially.
+
+**Default value:**  `1.0 1.0 1.0` (not really, its disabled completely by default)
+
+**Possible options:** Values from 0.0 to X.X tweak it to your liking.
 # CorsairSDK `[sdk.CorsairCueSDK]`
 ## exclusivemode (bool)
 > Specifies whether or not the sdk uses exclusive mode (no other application can access the leds while exclusive mode is enabled).
