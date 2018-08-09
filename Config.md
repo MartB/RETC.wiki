@@ -21,6 +21,7 @@ EM_KEYPAD = ORBWEAVER_CHROMA
 
 [sdk.CorsairCueSDK]
 enabled = true
+gamma_adjustment = 1.0 1.0 1.0
 
 [sdk.RazerPassthrough]
 enabled = true
