@@ -80,6 +80,7 @@ If you want to keep your cpu usage low i encourage you to set it to 1 millisecon
 **Possible options:** `true|false`
 ## gamma_adjustment (Vec3D)
 > Specifies the gamma values used within retc, can be used to brighten / darken colors artificially.
+> The color order is RGB, please do not use any other separators besides a simple space.
 
 **Default value:**  `1.0 1.0 1.0` (not really, its disabled completely by default)
 
